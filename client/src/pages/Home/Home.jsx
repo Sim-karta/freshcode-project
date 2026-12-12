@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { connect } from 'react-redux';
 import Header from '../../components/Header/Header';
 import CONSTANTS from '../../constants';
@@ -249,6 +249,75 @@ const Home = props => {
               <Link className={styles.button__link} to='/dashboard'>
                 DASHBOARD
               </Link>
+            </div>
+            <div className={styles.greyContainer}>
+              <h2>Like A Naming Agency, But Better</h2>
+              <p>
+                With Atom’s managed contests, leverage our team’s naming
+                expertise and our pool of 300K+ naming experts. Our
+                hybrid-solution partners you with a trained Atom branding
+                consultant who will guide your crowdsourcing process
+                step-by-step to get the best results possible.
+              </p>
+              <ul className={styles.advantagesList}>
+                <li className={styles.advantagesItem}>
+                  <img
+                    className={styles.advantagesImg}
+                    src={`${CONSTANTS.STATIC_IMAGES_PATH}handshake.svg`}
+                    alt='Consultant Led'
+                    width='50px'
+                    height='50px'
+                  />
+                  <p className={styles.advantagesTitle}>Consultant Led</p>
+                  <span className={styles.advantagesText}>
+                    Work one-on-one with a Atom branding consultant.
+                  </span>
+                </li>
+                <li className={styles.advantagesItem}>
+                  <img
+                    className={styles.advantagesImg}
+                    src={`${CONSTANTS.STATIC_IMAGES_PATH}people-team.svg`}
+                    alt='Crowd Powered'
+                    width='50px'
+                    height='50px'
+                  />
+                  <p className={styles.advantagesTitle}>Crowd Powered</p>
+                  <span className={styles.advantagesText}>
+                    Work with our top rated Creatives and receive a huge breadth
+                    of ideas.
+                  </span>
+                </li>
+                <li className={styles.advantagesItem}>
+                  <img
+                    className={styles.advantagesImg}
+                    src={`${CONSTANTS.STATIC_IMAGES_PATH}pie-chart.svg`}
+                    alt='Trademark Reports'
+                    width='50px'
+                    height='50px'
+                  />
+                  <p className={styles.advantagesTitle}>Trademark Reports</p>
+                  <span className={styles.advantagesText}>
+                    Comprehensive trademark screening on your shortlisted names.
+                  </span>
+                </li>
+                <li className={styles.advantagesItem}>
+                  <img
+                    className={styles.advantagesImg}
+                    src={`${CONSTANTS.STATIC_IMAGES_PATH}megaphone.svg`}
+                    alt='Audience Testing'
+                    width='50px'
+                    height='50px'
+                  />
+                  <p className={styles.advantagesTitle}>Audience Testing</p>
+                  <span className={styles.advantagesText}>
+                    Get rapid feedback from real people on your shortlist of
+                    business names.
+                  </span>
+                </li>
+              </ul>
+              <a href='http://www.google.com' className={styles.learnMoreBtn}>
+                Learn more
+              </a>
             </div>
             <div className={styles.blueContainer}>
               <h2 className={styles.whiteUnderline}>What our customers say</h2>

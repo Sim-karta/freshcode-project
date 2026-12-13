@@ -76,6 +76,9 @@ const ContestSideBar = props => {
               <div className={styles.customerNameContainer}>
                 <span>{`${User.firstName} ${User.lastName}`}</span>
                 <span>{User.displayName}</span>
+                <a className={styles.userEmail} href={`mailto:${User.email}`}>
+                  {User.email}
+                </a>
               </div>
             </div>
           </div>

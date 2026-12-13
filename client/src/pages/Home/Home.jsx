@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { connect } from 'react-redux';
 import Header from '../../components/Header/Header';
 import CONSTANTS from '../../constants';
@@ -8,6 +8,7 @@ import Footer from '../../components/Footer/Footer';
 import styles from './Home.module.sass';
 import carouselConstants from '../../carouselConstants';
 import Spinner from '../../components/Spinner/Spinner';
+import advantages from './advantages.json';
 
 const Home = props => {
   const [index, setIndex] = useState(0);
@@ -262,69 +263,23 @@ const Home = props => {
                 </p>
               </div>
               <ul className={styles.advantagesList}>
-                <li className={styles.advantagesItem}>
-                  <img
-                    className={styles.advantagesImg}
-                    src={`${CONSTANTS.STATIC_IMAGES_PATH}handshake.svg`}
-                    alt='Consultant Led'
-                    width='50px'
-                    height='50px'
-                  />
-                  <div className={styles.advantagesBody}>
-                    <p className={styles.advantagesTitle}>Consultant Led</p>
-                    <span className={styles.advantagesText}>
-                      Work one-on-one with a Atom branding consultant.
-                    </span>
-                  </div>
-                </li>
-                <li className={styles.advantagesItem}>
-                  <img
-                    className={styles.advantagesImg}
-                    src={`${CONSTANTS.STATIC_IMAGES_PATH}people-team.svg`}
-                    alt='Crowd Powered'
-                    width='50px'
-                    height='50px'
-                  />
-                  <div className={styles.advantagesBody}>
-                    <p className={styles.advantagesTitle}>Crowd Powered</p>
-                    <span className={styles.advantagesText}>
-                      Work with our top rated Creatives and receive a huge
-                      breadth of ideas.
-                    </span>
-                  </div>
-                </li>
-                <li className={styles.advantagesItem}>
-                  <img
-                    className={styles.advantagesImg}
-                    src={`${CONSTANTS.STATIC_IMAGES_PATH}pie-chart.svg`}
-                    alt='Trademark Reports'
-                    width='50px'
-                    height='50px'
-                  />
-                  <div className={styles.advantagesBody}>
-                    <p className={styles.advantagesTitle}>Trademark Reports</p>
-                    <span className={styles.advantagesText}>
-                      Comprehensive trademark screening on your shortlisted
-                      names.
-                    </span>
-                  </div>
-                </li>
-                <li className={styles.advantagesItem}>
-                  <img
-                    className={styles.advantagesImg}
-                    src={`${CONSTANTS.STATIC_IMAGES_PATH}megaphone.svg`}
-                    alt='Audience Testing'
-                    width='50px'
-                    height='50px'
-                  />
-                  <div className={styles.advantagesBody}>
-                    <p className={styles.advantagesTitle}>Audience Testing</p>
-                    <span className={styles.advantagesText}>
-                      Get rapid feedback from real people on your shortlist of
-                      business names.
-                    </span>
-                  </div>
-                </li>
+                {advantages.map((item, i) => {
+                  return (
+                    <li key={i} className={styles.advantagesItem}>
+                      <img
+                        className={styles.advantagesImg}
+                        src={`${CONSTANTS.STATIC_IMAGES_PATH}${item.icon}`}
+                        alt={item.title}
+                      />
+                      <div className={styles.advantagesBody}>
+                        <p className={styles.advantagesTitle}>{item.title}</p>
+                        <span className={styles.advantagesText}>
+                          {item.text}
+                        </span>
+                      </div>
+                    </li>
+                  );
+                })}
               </ul>
               <a href='http://www.google.com' className={styles.learnMoreBtn}>
                 Learn more

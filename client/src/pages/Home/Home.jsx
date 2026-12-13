@@ -251,14 +251,16 @@ const Home = props => {
               </Link>
             </div>
             <div className={styles.greyContainer}>
-              <h2>Like A Naming Agency, But Better</h2>
-              <p>
-                With Atom’s managed contests, leverage our team’s naming
-                expertise and our pool of 300K+ naming experts. Our
-                hybrid-solution partners you with a trained Atom branding
-                consultant who will guide your crowdsourcing process
-                step-by-step to get the best results possible.
-              </p>
+              <div className={styles.headerSection}>
+                <h2>Like A Naming Agency, But Better</h2>
+                <p className={styles.blueUnderline}>
+                  With Atom’s managed contests, leverage our team’s naming
+                  expertise and our pool of 300K+ naming experts. Our
+                  hybrid-solution partners you with a trained Atom branding
+                  consultant who will guide your crowdsourcing process
+                  step-by-step to get the best results possible.
+                </p>
+              </div>
               <ul className={styles.advantagesList}>
                 <li className={styles.advantagesItem}>
                   <img
@@ -268,10 +270,12 @@ const Home = props => {
                     width='50px'
                     height='50px'
                   />
-                  <p className={styles.advantagesTitle}>Consultant Led</p>
-                  <span className={styles.advantagesText}>
-                    Work one-on-one with a Atom branding consultant.
-                  </span>
+                  <div className={styles.advantagesBody}>
+                    <p className={styles.advantagesTitle}>Consultant Led</p>
+                    <span className={styles.advantagesText}>
+                      Work one-on-one with a Atom branding consultant.
+                    </span>
+                  </div>
                 </li>
                 <li className={styles.advantagesItem}>
                   <img
@@ -281,11 +285,13 @@ const Home = props => {
                     width='50px'
                     height='50px'
                   />
-                  <p className={styles.advantagesTitle}>Crowd Powered</p>
-                  <span className={styles.advantagesText}>
-                    Work with our top rated Creatives and receive a huge breadth
-                    of ideas.
-                  </span>
+                  <div className={styles.advantagesBody}>
+                    <p className={styles.advantagesTitle}>Crowd Powered</p>
+                    <span className={styles.advantagesText}>
+                      Work with our top rated Creatives and receive a huge
+                      breadth of ideas.
+                    </span>
+                  </div>
                 </li>
                 <li className={styles.advantagesItem}>
                   <img
@@ -295,10 +301,13 @@ const Home = props => {
                     width='50px'
                     height='50px'
                   />
-                  <p className={styles.advantagesTitle}>Trademark Reports</p>
-                  <span className={styles.advantagesText}>
-                    Comprehensive trademark screening on your shortlisted names.
-                  </span>
+                  <div className={styles.advantagesBody}>
+                    <p className={styles.advantagesTitle}>Trademark Reports</p>
+                    <span className={styles.advantagesText}>
+                      Comprehensive trademark screening on your shortlisted
+                      names.
+                    </span>
+                  </div>
                 </li>
                 <li className={styles.advantagesItem}>
                   <img
@@ -308,11 +317,13 @@ const Home = props => {
                     width='50px'
                     height='50px'
                   />
-                  <p className={styles.advantagesTitle}>Audience Testing</p>
-                  <span className={styles.advantagesText}>
-                    Get rapid feedback from real people on your shortlist of
-                    business names.
-                  </span>
+                  <div className={styles.advantagesBody}>
+                    <p className={styles.advantagesTitle}>Audience Testing</p>
+                    <span className={styles.advantagesText}>
+                      Get rapid feedback from real people on your shortlist of
+                      business names.
+                    </span>
+                  </div>
                 </li>
               </ul>
               <a href='http://www.google.com' className={styles.learnMoreBtn}>

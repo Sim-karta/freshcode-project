@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { connect } from 'react-redux';
 import Header from '../../components/Header/Header';
@@ -8,6 +8,7 @@ import Footer from '../../components/Footer/Footer';
 import styles from './Home.module.sass';
 import carouselConstants from '../../carouselConstants';
 import Spinner from '../../components/Spinner/Spinner';
+import advantages from './advantages.json';
 
 const Home = props => {
   const [index, setIndex] = useState(0);
@@ -249,6 +250,40 @@ const Home = props => {
               <Link className={styles.button__link} to='/dashboard'>
                 DASHBOARD
               </Link>
+            </div>
+            <div className={styles.greyContainer}>
+              <div className={styles.headerSection}>
+                <h2>Like A Naming Agency, But Better</h2>
+                <p className={styles.blueUnderline}>
+                  With Atom’s managed contests, leverage our team’s naming
+                  expertise and our pool of 300K+ naming experts. Our
+                  hybrid-solution partners you with a trained Atom branding
+                  consultant who will guide your crowdsourcing process
+                  step-by-step to get the best results possible.
+                </p>
+              </div>
+              <ul className={styles.advantagesList}>
+                {advantages.map((item, i) => {
+                  return (
+                    <li key={i} className={styles.advantagesItem}>
+                      <img
+                        className={styles.advantagesImg}
+                        src={`${CONSTANTS.STATIC_IMAGES_PATH}${item.icon}`}
+                        alt={item.title}
+                      />
+                      <div className={styles.advantagesBody}>
+                        <p className={styles.advantagesTitle}>{item.title}</p>
+                        <span className={styles.advantagesText}>
+                          {item.text}
+                        </span>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+              <a href='http://www.google.com' className={styles.learnMoreBtn}>
+                Learn more
+              </a>
             </div>
             <div className={styles.blueContainer}>
               <h2 className={styles.whiteUnderline}>What our customers say</h2>

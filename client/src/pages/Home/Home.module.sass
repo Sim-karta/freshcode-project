@@ -183,7 +183,6 @@
       margin-bottom: 10px
       border-right: 0
 
-
   .step
     display: flex
     flex-direction: row
@@ -203,6 +202,81 @@
 
     img
       width: 100%
+
+  .sectionHeader
+    
+
+  .advantagesList
+    display: grid
+    grid-template-columns: repeat(4, minmax(0, 1fr))
+    gap: 28px
+    width: 100%
+    max-width: 1000px
+    padding-block: 50px
+
+    @media screen and (max-width: 760px)
+      grid-template-columns: repeat(2, minmax(0, 1fr))
+      gap: 36px 20px
+
+    @media screen and (max-width: 520px)
+      grid-template-columns: 1fr
+      gap: 32px
+
+    .advantagesItem
+      display: flex
+      min-width: 0
+      flex-direction: column
+      align-items: center
+      gap: 44px
+      padding: 0 8px
+      text-align: center
+
+      .advantagesImg
+        box-sizing: border-box
+        width: 64px
+        height: 64px
+        padding: 16px
+        border-radius: 14px
+        background-color: #fff
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2)
+
+      .advantagesBody
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 8px
+
+      .advantagesTitle
+        font-size: 16px
+        font-weight: 700
+        line-height: 20px
+
+      .advantagesText
+        color: #888
+        font-size: 12px
+        line-height: 18px
+
+      @media screen and (max-width: 520px)
+        gap: 20px
+
+  .learnMoreBtn
+    display: inline-flex
+    min-width: 98px
+    min-height: 40px
+    align-items: center
+    justify-content: center
+    padding: 0 16px
+    border-radius: 6px
+    background-color: #ff6b4a
+    color: #fff
+    font-size: 14px
+    font-weight: 600
+    text-decoration: none
+    transition-duration: 0.2s
+
+    &:hover
+      background-color: #ed5b3b
+      color: #fff
 
 
 .whiteStep
@@ -308,13 +382,12 @@
   h2
     margin-bottom: 40px
 
-
+.headerSection,
 .headerBar
   display: flex
   flex-direction: column
   justify-content: flex-start
   align-items: center
-  padding-top: 75px
   max-width: 1140px
 
   h3
@@ -332,6 +405,8 @@
     font-weight: 400
     line-height: 25px
 
+.headerBar 
+  padding-top: 75px
 
 .headline
   margin: 20px 0

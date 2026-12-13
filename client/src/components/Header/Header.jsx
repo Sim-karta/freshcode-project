@@ -36,7 +36,7 @@ class Header extends React.Component {
               }
               alt='user'
             />
-            <span>{`Hi, ${this.props.data.displayName}`}</span>
+            <span>{`Hi, ${this.props.data.firstName} ${this.props.data.lastName}`}</span>
             <img
               src={`${CONSTANTS.STATIC_IMAGES_PATH}menu-down.png`}
               alt='menu'
@@ -107,10 +107,10 @@ class Header extends React.Component {
           <a href='http://www.google.com'>Read Announcement</a>
         </div>
         <div className={styles.loginSignnUpHeaders}>
-          <div className={styles.numberContainer}>
+          <a href='tel: 8773553585' className={styles.numberContainer}>
             <img src={`${CONSTANTS.STATIC_IMAGES_PATH}phone.png`} alt='phone' />
             <span>(877)&nbsp;355-3585</span>
-          </div>
+          </a>
           <div className={styles.userButtonsContainer}>
             {this.renderLoginButtons()}
           </div>
@@ -132,28 +132,28 @@ class Header extends React.Component {
                   />
                   <ul>
                     <li>
-                      <a href='http://www.google.com'>Beauty</a>
+                      <a href='http://www.google.com'>BEAUTY</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>Consulting</a>
+                      <a href='http://www.google.com'>CONSULTING</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>E-Commerce</a>
+                      <a href='http://www.google.com'>E-COMMERCE</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>Fashion & Clothing</a>
+                      <a href='http://www.google.com'>FASHION & CLOTHING</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>Finance</a>
+                      <a href='http://www.google.com'>FINANCE</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>Real Estate</a>
+                      <a href='http://www.google.com'>REAL ESTATE</a>
                     </li>
                     <li>
-                      <a href='http://www.google.com'>Tech</a>
+                      <a href='http://www.google.com'>TECH</a>
                     </li>
                     <li className={styles.last}>
-                      <a href='http://www.google.com'>More Categories</a>
+                      <a href='http://www.google.com'>MORE CATEGORIES</a>
                     </li>
                   </ul>
                 </li>
